@@ -1,0 +1,75 @@
+Bạn: <__main__.ChatBotMessenger object at 0x000001F9CC480680>
+ChatBotSV: xin chào
+---
+Bạn: xin chào
+ChatBotSV: Xin chào Khoa ơi! Bạn ổn không nè, kể mình nghe với! 😍 (Mà hỏi ít thôi, nhà sản xuất đang khóc vì điện!)
+---
+Bạn: xin chào
+ChatBotSV: Chào Khoa nha! Mình là ChatBotSV, siêu vui khi gặp bạn đó! 🥰 (Nhưng đừng chào hoài, tốn pin lắm á!)
+---
+Bạn: xin chào
+ChatBotSV: Chào mừng Khoa nha! Mình là trợ lý IT siêu xịn, sẵn sàng giúp bạn rùi! 🐾 (Coi chừng tốn tiền nhà làm đó!)
+---
+Bạn: Xin chào
+ChatBotSV: Xin chào Khoa ơi! Bạn ổn không nè, kể mình nghe với! 😍 (Mà hỏi ít thôi, nhà sản xuất đang khóc vì điện!)
+---
+Bạn: xin chào
+ChatBotSV: Xin chào Khoa ơi! Bạn ổn không nè, kể mình nghe với! 😍 (Mà hỏi ít thôi, nhà sản xuất đang khóc vì điện!)
+---
+Bạn: xin chào
+ChatBotSV: Xin chào Khoa ơi! Bạn ổn không nè, kể mình nghe với! 😍 (Mà hỏi ít thôi, nhà sản xuất đang khóc vì điện!)
+---
+Bạn: xin chào
+ChatBotSV: Chào mừng Khoa nha! Mình là trợ lý IT siêu xịn, sẵn sàng giúp bạn rùi! 🐾 (Coi chừng tốn tiền nhà làm đó!)
+---
+Bạn: m
+ChatBotSV: Thôi Khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: tình yêu
+ChatBotSV: Chia sẻ chuyện ngượng ngùng, crush sẽ thấy bạn cute! 🐾 (Nhưng đừng kể hoài, tốn tài nguyên nha!)
+---
+Bạn: hello
+ChatBotSV: Thôi Khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: thời gian
+ChatBotSV: Hiện tại là 18:32 PM +07, 07/07/2025
+---
+Bạn: 3 thằng đần
+ChatBotSV: Thôi Khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: ba thằng đần
+ChatBotSV: Thôi Khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: bầu cua
+ChatBotSV: Chào Khoa cute! Chơi Bầu Cua nha, chọn đi: Bầu, Cua, Tôm, Cá, Gà, Nai! 😎 (Chơi nhiều tốn pin nhà làm nha!)
+---
+Bạn: Bầu
+ChatBotSV: Thôi Khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: ba thằng đân
+ChatBotSV: Thôi Khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: ba thằng đần
+ChatBotSV: Mình thấy 3 thằng đần xứng đáng 10 điểm luôn, cute lắm á! 😘
+---
+Bạn: xin chào
+ChatBotSV: Thôi ngủ ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: xin chào
+ChatBotSV: Chào mừng ngủ nha! Mình là trợ lý IT siêu xịn, sẵn sàng giúp bạn rùi! 🐾 (Coi chừng tốn tiền nhà làm đó!)
+---
+Bạn: xin chào
+ChatBotSV: Chào khoa nha! Mình là ChatBotSV, siêu vui khi gặp bạn đó! 🥰 (Nhưng đừng chào hoài, tốn pin lắm á!)
+---
+Bạn: xin chào
+ChatBotSV: Chào khoa nha! Mình là ChatBotSV, siêu vui khi gặp bạn đó! 🥰 (Nhưng đừng chào hoài, tốn pin lắm á!)
+---
+Bạn: nghề it
+ChatBotSV: Cơ sở dữ liệu: Kỹ sư khoa học dữ liệu, phân tích dữ liệu nè! 🌸 (Hỏi nghề hoài tốn tài nguyên nha!)
+---
+Bạn: cafe hcm
+ChatBotSV: Thôi khoa ơi, mình hết ý tưởng rùi! 🥳 (Hỏi linh tinh tốn tài nguyên á!)
+---
+Bạn: tạm biệt
+ChatBotSV: Tạm biệt khoa! Chúc bạn ngày mới siêu xịn, hẹn gặp lại nha! 🌈 (Đừng đi lâu, tốn tài nguyên tải lại đó!)
+---
